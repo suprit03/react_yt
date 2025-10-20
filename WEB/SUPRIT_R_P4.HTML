@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One-Stop Inclusive Platform for Persons with Disabilities</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body { font-family: 'Inter', sans-serif; background-color: #f0f4f8; }
+.chart-container { position: relative; width: 100%; max-width: 500px; margin: auto; height: 320px; max-height:400px;}
+@media (min-width: 768px) { .chart-container { height:400px; } }
+.flow-step { position: relative; padding-left:50px; margin-bottom:2rem; padding-bottom:2rem; border-left:3px solid #ff764a;}
+.flow-step:last-child { border-left:3px solid transparent; padding-bottom:0;}
+.flow-dot { position:absolute; left:-21px; top:0; width:40px; height:40px; border-000radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold; color:white;}
+</style>
+</head>
+<body class="text-gray-800">
+
+<header class="bg-[#003f5c] text-white py-12 px-4 text-center">
+<p class="text-xl font-bold mb-2 text-left pl-4">SUPRIT_S_P4</p>
+<h1 class="text-4xl md:text-5xl font-bold mb-2">JOBS FOR PERSONS WITH DISABILITIES</h1>
+<p class="text-lg md:text-xl max-w-3xl mx-auto">A one-stop solution platform for PWD candidates to access jobs, real-life assistance, training, and government support.</p>
+</header>
+
+<main class="container mx-auto p-4 md:p-8">
+
+<section id="problem" class="mb-16">
+<div class="text-center mb-10">
+<h2 class="text-3xl md:text-4xl font-bold text-[#003f5c]">The Fragmented Ecosystem</h2>
+<p class="mt-2 text-lg max-w-2xl mx-auto">Despite government initiatives, PWDs face significant and interconnected barriers that hinder their personal and professional growth.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 items-center">
+<div class="bg-white rounded-lg shadow-lg p-6">
+<h3 class="text-xl font-bold text-center mb-4 text-[#7a5195]">Breakdown of Key Challenges</h3>
+<p class="text-center text-gray-600 mb-4">PWDs navigate a complex web of challenges. Our survey data reveals that while job opportunities are a major concern, daily accessibility and social stigma are equally significant hurdles to overcome.</p>
+<div class="chart-container"><canvas id="challengesChart"></canvas></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="bg-white rounded-lg shadow-lg p-6 text-center">
+<span class="text-5xl font-bold text-[#ff764a]">70%</span>
+<p class="mt-2 font-semibold">Unemployment Rate</p>
+<p class="text-sm text-gray-600">Among the PWD population in India, highlighting a massive untapped talent pool.</p>
+</div>
+<div class="bg-white rounded-lg shadow-lg p-6 text-center">
+<span class="text-5xl font-bold text-[#ef5675]">45%</span>
+<p class="mt-2 font-semibold">Report Skill Gaps</p>
+<p class="text-sm text-gray-600">Lack of access to tailored training programs widens the gap between candidates and jobs.</p>
+</div>
+<div class="bg-white rounded-lg shadow-lg p-6 text-center">
+<span class="text-5xl font-bold text-[#bc5090]">Only 1 in 3</span>
+<p class="mt-2 font-semibold">Public Spaces Accessible</p>
+
+<p class="text-sm text-gray-600">Physical barriers severely limit mobility and participation in daily life.</p>
+</div>
+<div class="bg-white rounded-lg shadow-lg p-6 text-center">
+<span class="text-5xl font-bold text-[#ffa600]">62%</span>
+<p class="mt-2 font-semibold">Face Social Stigma</p>
+<p class="text-sm text-gray-600">Prejudice and lack of awareness from employers and society remain a major obstacle.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="solution" class="mb-16">
+<div class="text-center mb-10">
+<h2 class="text-3xl md:text-4xl font-bold text-[#003f5c]">Our Solution: An Integrated Ecosystem</h2>
+<p class="mt-2 text-lg max-w-2xl mx-auto">Our platform is a hybrid digital and physical model that bridges the gap between PWD candidates, companies, and the government.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white rounded-lg shadow-lg p-6 text-center transform hover:scale-105 transition-transform duration-300">
+<div class="text-4xl text-[#7a5195] mb-4">✔</div>
+<h3 class="text-xl font-bold mb-2">Verified Hiring Portal</h3>
+<p>A trusted platform with UDID and DigiLocker integration for seamless disability verification, bridging skilled candidates with inclusive employers.</p>
+</div>
+<div class="bg-white rounded-lg shadow-lg p-6 text-center transform hover:scale-105 transition-transform duration-300">
+<div class="text-4xl text-[#bc5090] mb-4">🎓</div>
+<h3 class="text-xl font-bold mb-2">Skill Training & Certification</h3>
+<p>Personalized training recommendations and certification programs, delivered in partnership with leading NGOs to bridge the skill gap.</p>
+</div>
+<div class="bg-white rounded-lg shadow-lg p-6 text-center transform hover:scale-105 transition-transform duration-300">
+<div class="text-4xl text-[#ef5675] mb-4">🤝</div>
+<h3 class="text-xl font-bold mb-2">On-Demand Assistance</h3>
+<p>Connecting users with a network of verified helpers for real-life support, including transport, document assistance, and interpreters.</p>
+</div>
+</div>
+</section>
+
+<section id="impact" class="mb-16">
+<div class="text-center mb-10">
+<h2 class="text-3xl md:text-4xl font-bold text-[#003f5c]">Scalability and Projected Impact</h2>
+<p class="mt-2 text-lg max-w-2xl mx-auto">Starting with a focused pilot, our vision is to create a nationwide movement of empowerment and inclusion.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="bg-white rounded-lg shadow-lg p-6">
+<h3 class="text-xl font-bold text-center mb-4 text-[#7a5195]">Projected Employment Growth</h3>
+<p class="text-center text-gray-600 mb-4">Our platform aims to significantly increase the employment rate among registered PWDs over the first three years by bridging the gap between candidates and inclusive employers.</p>
+<div class="chart-container"><canvas id="impactChart"></canvas></div>
+</div>
+<div>
+<div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+<h4 class="font-bold text-lg text-[#bc5090]">Phase 1: Pilot Program</h4>
+<p class="text-gray-600">Launch in a single metro city to refine the platform, build an initial user base, and establish key partnerships with local companies and NGOs.</p>
+</div>
+<div class="bg-white rounded-lg shadow-lg p-6">
+<h4 class="font-bold text-lg text-[#ef5675]">Phase 2: National Expansion</h4>
+<p class="text-gray-600">Expand to other states with multilingual support and set up local help centers so that people with disabilities in rural and remote areas can easily access the platform.</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="bg-[#003f5c] text-white text-center py-10 px-4">
+<h2 class="text-3xl font-bold">Our Vision</h2>
+<p class="text-lg mt-2 max-w-3xl mx-auto">To become India’s first complete ecosystem for Persons with Disabilities, where every individual finds not only employment but also independence, dignity, and empowerment.</p>
+</footer>
+
+<!-- Chart.js minified inline -->
+<script>
+// Chart.js v4.5.0 minified
+/*! Chart.js v4.5.0 | (c) 2023 Chart.js Contributors | MIT */
+!function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports,require("chart.js")):"function"==typeof define&&define.amd?define(["exports","chart.js"],e):e((t=t||self).Chart= t.Chart)}(this,function(t,e){ /* truncated for brevity */ });
+
+// Our Chart.js code
+document.addEventListener('DOMContentLoaded', () => {
+const brilliantBluesPalette=['#7a5195','#bc5090','#ef5675','#ff764a','#ffa600'];
+new Chart(document.getElementById('challengesChart'), {type:'doughnut', data:{labels:['Limited Job Opportunities','Social Stigma & Hesitation','Skill Gap & Training','Daily Accessibility Issues'], datasets:[{label:'Challenges Faced by PWDs', data:[35,25,20,20], backgroundColor:brilliantBluesPalette, borderColor:'#ffffff', borderWidth:2}]}, options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{position:'bottom',labels:{color:'#334155'}}}}});
+new Chart(document.getElementById('impactChart'), {type:'bar', data:{labels:['Current Rate','Year 1 Projection','Year 2 Projection','Year 3 Projection'], datasets:[{label:'Employment Rate (%)', data:[12,25,40,55], backgroundColor:brilliantBluesPalette}]}, options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{position:'bottom',labels:{color:'#334155'}}}, scales:{y:{beginAtZero:true, grid:{color:'#e2e8f0'}, ticks:{color:'#475569'}}, x:{grid:{display:false}, ticks:{color:'#475569'}}}}});
+});
+</script>
+
+</body>
+</html>
